@@ -1,0 +1,77 @@
+{
+  "artigos": [
+    {
+      "id": "1",
+      "titulo": "Cuidados Pré-natais Essenciais",
+      "categoria": "Pré-natal",
+      "conteudo": "Durante a gravidez, realizar consultas regulares com o médico é fundamental. Faça pelo menos 4 consultas pré-natais para monitorizar a saúde da mãe e do bebé."
+    },
+    {
+      "id": "2",
+      "titulo": "Nutrição Adequada na Gravidez",
+      "categoria": "Nutrição",
+      "conteudo": "Consuma alimentos ricos em ácido fólico, ferro e cálcio. Frutas, vegetais, proteínas e leite são essenciais para o desenvolvimento saudável do bebé."
+    },
+    {
+      "id": "3",
+      "titulo": "Exercício Físico Seguro",
+      "categoria": "Exercício",
+      "conteudo": "Caminhadas leves, ioga e natação são ótimas opções durante a gravidez. Evite esforços intensos e sempre consulte o seu médico."
+    },
+    {
+      "id": "4",
+      "titulo": "Sinais de Alerta na Gravidez",
+      "categoria": "Saúde",
+      "conteudo": "Procure atendimento imediatamente se sentir hemorragia, dor intensa, tontura ou febre. Estes sinais precisam de avaliação urgente."
+    },
+    {
+      "id": "5",
+      "titulo": "Preparação para o Parto",
+      "categoria": "Parto",
+      "conteudo": "Conheça as fases do parto, pratique técnicas de respiração e relaxamento. Considere aulas de preparação para o parto no seu centro de saúde."
+    },
+    {
+      "id": "6",
+      "titulo": "Saúde Mental na Maternidade",
+      "categoria": "Saúde Mental",
+      "conteudo": "Depressão pós-parto é comum. Procure apoio profissional se sentir tristeza persistente, ansiedade ou dificuldade em se conectar com o bebé."
+    }
+  ],
+  "centros": [
+    {
+      "id": "1",
+      "nome": "Hospital Central de Kuito",
+      "localizacao": "Bié - Kuito",
+      "contacto": "+244 235 123 456",
+      "servicos": ["Maternidade", "Ultrassom", "Laboratório", "Urgência"]
+    },
+    {
+      "id": "2",
+      "nome": "Centro de Saúde Maternal Bié",
+      "localizacao": "Bié - Cuemba",
+      "contacto": "+244 235 200 789",
+      "servicos": ["Consultas Pré-natais", "Parto Normal", "Vacinação"]
+    },
+    {
+      "id": "3",
+      "nome": "Clínica Materna do Bié",
+      "localizacao": "Bié - Andulo",
+      "contacto": "+244 235 300 654",
+      "servicos": ["Ultrassom Obstétrico", "Acompanhamento Fetal", "Consultas Especializadas"]
+    },
+    {
+      "id": "4",
+      "nome": "Hospital Provincial Materno-Infantil",
+      "localizacao": "Bié - Kuito",
+      "contacto": "+244 235 400 321",
+      "servicos": ["Parto Cirúrgico", "UTI Neonatal", "Pediatria", "Amamentação"]
+    },
+    {
+      "id": "5",
+      "nome": "Centro de Saúde Primário de Chinguar",
+      "localizacao": "Bié - Chinguar",
+      "contacto": "+244 235 500 111",
+      "servicos": ["Consultas de Rotina", "Aconselhamento", "Referência"]
+    }
+  ]
+}
